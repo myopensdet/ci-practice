@@ -19,3 +19,5 @@ python -m pytest
 ```
 
 All data here is made up. Never put real passwords, tokens or customer data in this repository.
+
+The pipelines live in `.github/workflows/`.
