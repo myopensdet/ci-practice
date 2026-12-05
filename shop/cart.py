@@ -1,7 +1,7 @@
 # Template from myOpenSDET: https://myopensdet.github.io/
 """A tiny shop: work out a cart's total, with coupons and shipping. All amounts are in cents."""
 
-COUPONS = {"SAVE10": 10, "HALF": 50}  # code -> percent off
+COUPONS = {"SAVE10": 10, "HALF": 50, "WELCOME": 15}  # code -> percent off
 FREE_SHIPPING_FROM = 5000  # orders of 50.00 or more ship free
 SHIPPING = 499
 
