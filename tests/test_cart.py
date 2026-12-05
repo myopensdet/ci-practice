@@ -26,5 +26,5 @@ def test_shipping_is_free_from_fifty(amount, fee):
 
 
 def test_total_with_coupon_and_shipping():
-    # 2 books = 49.98, minus 10% = 44.98 (rounded down to the cent), plus 4.99 shipping
+    # 2 books = 49.98, minus 10% (4.99, the discount is rounded down) = 44.99, plus 4.99 shipping
     assert total([{**BOOK, "qty": 2}], "SAVE10") == 4499 + 499
