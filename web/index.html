@@ -11,7 +11,7 @@
     let count = 0;
     document.getElementById("add").addEventListener("click", () => {
       count += 1;
-      document.getElementById("cart").textContent = `Cart: ${count} items`;
+      document.getElementById("cart").textContent = `Cart: ${count} item${count === 1 ? "" : "s"}`;
     });
   </script>
 </body>
