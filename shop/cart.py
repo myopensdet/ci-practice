@@ -21,7 +21,7 @@ def discount(amount: int, code: str | None) -> int:
 
 
 def shipping(amount: int) -> int:
-    return 0 if amount >= FREE_SHIPPING_FROM else SHIPPING
+    return 0 if amount > FREE_SHIPPING_FROM else SHIPPING
 
 
 def total(items: list[dict], code: str | None = None) -> int:
