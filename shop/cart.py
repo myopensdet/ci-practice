@@ -17,7 +17,7 @@ def discount(amount: int, code: str | None) -> int:
         return amount
     if code not in COUPONS:
         raise ValueError(f"unknown coupon: {code}")
-    return amount * (100 - COUPONS[code]) // 100
+    return amount - amount * COUPONS[code] // 100
 
 
 def shipping(amount: int) -> int:
